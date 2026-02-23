@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Website Adee</title>
+    <style>
+        body {
+            background-color: #0f172a;
+            color: white;
+            text-align: center;
+            padding-top: 100px;
+            font-family: Arial;
+        }
+
+        button {
+            padding: 10px 20px;
+            background-color: #22c55e;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+        }
+    </style>
+
+    <script>
+        function ubahTeks() {
+            document.getElementById("teks").innerHTML =
+            "🔥 Aku serius mau jadi programmer sukses!";
+        }
+    </script>
+</head>
+<body>
+
+    <h1>Halo, Ini Website Pertamaku 🚀</h1>
+
+    <p id="teks">Aku sedang belajar coding.</p>
+
+    <button onclick="ubahTeks()">Klik Aku</button>
+
+</body>
+</html>
